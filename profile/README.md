@@ -14,3 +14,5 @@ are on [Hugging Face](https://huggingface.co/collections/CloudHolic/harmonyrl).
   data preparation, training, evaluation, and the results.
 - [**HarmonyRL**](https://github.com/HarmonyRL/HarmonyRL): Python library that harmonizes lead
   sheets from MusicXML and MIDI files with the models.
+- [**HarmonyRL.cpp**](https://github.com/HarmonyRL/HarmonyRL.cpp): desktop app, C++ library and
+  C API that run the models without Python.
